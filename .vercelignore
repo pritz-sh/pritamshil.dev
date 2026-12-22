@@ -1,0 +1,4 @@
+# Not part of the website: keep these off the live site
+tests/
+README.md
+.superpowers/

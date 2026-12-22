@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".45" stop-color="#ff7a3d"/><stop offset="1" stop-color="#e8457c"/></linearGradient></defs>
+  <rect width="200" height="200" fill="#161026"/>
+  <g stroke="url(#g)" stroke-width="5" stroke-linecap="round" opacity=".22">
+    <path d="M30 100v0M45 85v30M60 70v60M75 90v20M90 60v80M105 80v40M120 50v100M135 75v50M150 88v24M165 95v10"/>
+  </g>
+  <text x="100" y="120" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="64" fill="url(#g)">PS</text>
+</svg>

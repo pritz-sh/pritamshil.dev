@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pritam Shil</title>
+  <meta name="description" content="Pritam Shil, PhD scholar in Computer Science & Engineering at NIT Durgapur, researching text-to-speech." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+</head>
+<body>
+  <nav class="nav" aria-label="Sections">
+    <a class="brand" href="#top" aria-label="Home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0" /></svg>
+      <span>Pritam Shil</span>
+    </a>
+    <ul id="nav-links"></ul>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
+    </button>
+  </nav>
+
+  <header class="hero" id="top">
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <div class="spotlight" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow mono"><span class="dot"></span><span id="affiliation"></span></p>
+        <h1 id="name"></h1>
+        <p class="role" id="title"></p>
+        <p class="tagline" id="tagline"></p>
+        <p class="bio" id="bio"></p>
+        <div class="actions">
+          <div class="links" id="links"></div>
+        </div>
+      </div>
+      <div class="portrait">
+        <img id="photo" alt="Portrait of Pritam Shil" />
+        <span class="ring" aria-hidden="true"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"></div></div>
+
+  <main id="content"></main>
+
+  <footer class="footer" id="contact">
+    <p class="mono ipa-big">/lɛts tɔːk/</p>
+    <h2>Let's talk.</h2>
+    <p>Open to collaborations on speech synthesis and related research.</p>
+    <div class="links" id="footer-links"></div>
+    <p class="fine mono">© <span id="year"></span> Pritam Shil · NIT Durgapur</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
